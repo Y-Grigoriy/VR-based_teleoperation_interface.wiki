@@ -29,4 +29,4 @@ Example of the procedure for VR teleoperation of the aerial manipulator is as fo
 
 MATLAB file [Manipulator_v21.m](https://github.com/Y-Grigoriy/VR-based-teleoperation-interface/blob/main/Manipulator_v21.m) contains code of GUI to control manipulator. Using the GUI, we can conveniently configure the robot and observe the real-time manipulator behavior using a computer. Depending on the manipulator components, GUI provides information about the work area of the manipulator and the required torques of servomotors. It also displays information about the current technical parameters of servomotors (voltage, speed, PID coefficients) and sensor data (force resistive and ultrasound sensors).
 
-The more detailed information about the project can be found in [the published paper](https://ieeexplore.ieee.org/abstract/document/8981574) and [my PhD thesis](https://www.skoltech.ru/app/data/uploads/2020/12/thesis1.pdf).
+The more detailed information about the project can be found in [the published paper](https://ieeexplore.ieee.org/abstract/document/8981574).
